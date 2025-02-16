@@ -10,7 +10,7 @@ percobaan tidak akan menjadi masalah
 
 Bisa diakses di [wokwi.com](https://wokwi.com/)
 
-# Cloud Virtual
+# Cloud Platform
 
 ## Blynk
 
